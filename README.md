@@ -1,7 +1,7 @@
 # Hi, I’m Gyan Ranjan
 
 **Full-stack engineer · Agentic AI · Solution architecture**  
-Senior Consultant at Jade Global · Hyderabad, India · [Connect on LinkedIn](https://www.linkedin.com/in/gyan-ranjan-601086b7)
+Senior Consultant at Jade Global · Hyderabad, India · [Engineering portfolio](https://gyanranjan94.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/gyan-ranjan-601086b7)
 
 I build software that turns requirements into code, runs tests and helps teams understand what changed. Over **7 years** in engineering, I’ve led platform migrations, reviewed system designs and mentored developers while staying hands-on with production code.
 
