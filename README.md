@@ -7,6 +7,10 @@ I build software that turns requirements into code, runs tests and helps teams u
 
 **How do I know an agent did the right thing?** I check its answer against the source material, then verify that the requested action actually succeeded.
 
+## Open-source project
+
+**[EvalForge](https://github.com/gyanranjan94/evalforge)** replays saved RAG and AI agent traces, compares them against a baseline, and blocks regressions in CI. The synthetic support demo catches an agent claiming a ticket update succeeded after the tool timed out. Run it locally without API keys or inspect the [passing GitHub Actions run](https://github.com/gyanranjan94/evalforge/actions/runs/52342735712).
+
 ## Selected engineering work
 
 ### Quality engineering agents
